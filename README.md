@@ -1,5 +1,8 @@
 # SimpleTweet
 
+> [!NOTE]
+> This is old Android coursework, kept as an archive. It isn't maintained, and the app may no longer build or run.
+
 **SimpleTweet** is an android app that allows a user to view his Twitter timeline. The app utilizes [Twitter REST API](https://dev.twitter.com/rest/public).
 
 Submitted by: **Christopher Obando**
